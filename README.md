@@ -145,3 +145,12 @@ AI Unlocker — независимая сторонняя утилита; она
 
 ❤ **[Благодарности](https://nova.gratis/donate/)** — если AI Unlocker оказался полезным.
 Это необязательный способ сказать "спасибо".
+
+
+## 📦 Model Weights
+Model weights are for non-commercial research unless stated otherwise.
+Check model card for extra constraints.
+## ⚠️ Limitation
+No guarantee of safety or fairness.
+## 📄 License
+MIT
