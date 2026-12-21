@@ -199,3 +199,19 @@ Contact us privately:
 4. Publish CVE advisory on the agreed date
 
 **Do not disclose publicly before we have a fix.**
+
+
+## License
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+Antigravity is licensed under the **MIT License**. See [LICENSE](LICENSE) for the full text.
+
+### What this means
+- ✅ Commercial use — build it into your product
+- ✅ Modification — change the source code
+- ✅ Distribution — share with others
+- ✅ Private use — no need to publish
+- ❌ Liability — software is provided "as is"
+
+Attribution appreciated but not required.
